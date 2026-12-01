@@ -1,0 +1,49 @@
+{
+ "_note": "Event types for the 2x2 cards. Each has body copy, an icon key and a color photo (file base name in assets/img plus the widths that exist, and an optional focus point for the crop).",
+ "events": [
+  {
+   "title": "Corporate events",
+   "blurb": "Galas, client appreciation, product launches and holiday parties. A polished live band that keeps the room moving and the schedule on time. Bring the full band for the main event, or an acoustic set for cocktail hour.",
+   "icon": "briefcase",
+   "image": "event-point",
+   "widths": [
+    640,
+    1280
+   ],
+   "alt": "A vocalist in a red sequin dress pointing out toward the audience while a second vocalist sings behind her on a blue-lit stage"
+  },
+  {
+   "title": "Private celebrations",
+   "blurb": "Milestone birthdays, anniversaries and weddings. The songs everyone grew up with, so the dance floor fills itself. Choose the full band for the party, or an acoustic set for a dinner or ceremony.",
+   "icon": "glass",
+   "image": "event-acoustic",
+   "widths": [
+    640,
+    1280
+   ],
+   "alt": "The acoustic trio seated on stage in captain hats: a vocalist at each side and a guitarist singing in the middle"
+  },
+  {
+   "title": "Festivals & park districts",
+   "blurb": "Daytime or headline slots, outdoor stages and summer series. Full production, with clear tech and logistics info for your producer.",
+   "icon": "sun",
+   "image": "event-festival",
+   "widths": [
+    640,
+    1280
+   ],
+   "alt": "Two vocalists in sparkling dresses singing at their microphones on a blue-lit stage, with the bass player behind them"
+  },
+  {
+   "title": "Theatres & PACs",
+   "blurb": "A seated, concert-ready show built around vocals and musicianship. Acoustic sets also suit smaller rooms. Press kit, stage plot and video available on request.",
+   "icon": "curtain",
+   "image": "event-keys",
+   "widths": [
+    640,
+    1280
+   ],
+   "alt": "A vocalist in a sparkling teal jacket and captain's hat singing at the microphone, with the keyboardist seated behind her"
+  }
+ ]
+}

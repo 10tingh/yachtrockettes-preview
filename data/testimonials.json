@@ -1,0 +1,54 @@
+{
+ "_note": "Real client comments (Facebook) and kind words from organizers. HOW TO EDIT: edit only this file. Each entry is { \"quote\": \"\", \"name\": \"\", \"location\": \"\", \"eventType\": \"\", \"source\": \"\" } (the quote is required; the rest are optional). Names are first name plus last initial, or a business name. The caption under a quote reads \"Name, Event type, Location (Source)\"; for organizers the location holds the organization. If the list is empty the whole testimonials section is hidden. \"venues\" is the list of past venues.",
+ "testimonials": [
+  {
+   "quote": "Thank you so much for coming out during our Lilac Time, everyone loved you!!!",
+   "name": "Danielle S.",
+   "location": "Lombard Park District"
+  },
+  {
+   "quote": "Oh what a night!! Thank you for a wonderful show!",
+   "name": "Drift on Pine",
+   "location": "Laporte, IN"
+  },
+  {
+   "quote": "Jim and the Yacht Rock-ettes were amazing. They worked with me as far as getting on base in an efficient manner and they put on an amazing show.",
+   "name": "Jennifer U.",
+   "location": "Naval Station Great Lakes"
+  },
+  {
+   "quote": "We loved y’all at MVG! Can’t wait to catch another show! Come back to Cincy!!!!!",
+   "name": "Amy R.",
+   "location": "Cincinnati, OH"
+  },
+  {
+   "quote": "Enjoyed every song and a glorious atmosphere.",
+   "name": "Dan D.",
+   "location": "Wilmette, IL"
+  },
+  {
+   "quote": "You guys were great and so much fun. Thanks for coming to Cincy!!!",
+   "name": "Kim F.",
+   "location": "Cincinnati, OH"
+  },
+  {
+   "quote": "We loved the whole night, great band.",
+   "name": "Diane B.",
+   "location": "Bloomingdale, IL"
+  },
+  {
+   "quote": "It was a great night with great music and great friends!",
+   "name": "Barb S.",
+   "location": "St. Charles, IL"
+  }
+ ],
+ "venues": [
+  "Roscoe",
+  "The Venue",
+  "Brookfield Music on Grand",
+  "Bloomingdale",
+  "Schaumburg",
+  "St. Charles",
+  "Wilmette"
+ ]
+}
