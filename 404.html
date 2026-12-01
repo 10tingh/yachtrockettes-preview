@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Served by GitHub Pages for any address the site does not have. The base tag makes the links below work from any depth: the real
+     site lives at the root of its domain, the preview in a folder (the first part of the address). -->
+<script>(function () {
+  var seg = location.pathname.split('/')[1], live = /^(www\.)?yachtrock-ettes\.com$/.test(location.hostname);
+  document.write('<base href="' + (live || !seg || seg.indexOf('.') > -1 ? '/' : '/' + seg + '/') + '">');
+})();</script>
+<title>Lost at sea | Yacht Rock-ettes</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#070B14">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  html { background: #070B14; color: #ECEEF3; }
+  body { margin: 0; min-height: 100svh; display: grid; place-items: center; padding: 32px 22px; text-align: center;
+         font-family: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif; line-height: 1.6; }
+  main { max-width: 34rem; }
+  img { width: 76px; height: auto; opacity: .9; margin-bottom: 26px; }
+  h1 { margin: 0 0 14px; font-family: "Archivo", "Helvetica Neue", Arial, sans-serif; font-weight: 600; letter-spacing: -.022em;
+       line-height: 1.06; font-size: clamp(2.2rem, 7vw, 3.6rem); text-wrap: balance; }
+  p { margin: 0 0 30px; color: #9BA5B8; font-size: 1.125rem; text-wrap: balance; }
+  a { display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 999px; background: #E9C27A; color: #0B1530;
+      font-family: "Archivo", "Helvetica Neue", Arial, sans-serif; font-weight: 600; font-size: .78rem; letter-spacing: .16em;
+      text-transform: uppercase; text-decoration: none; transition: background .25s; }
+  a:hover, a:focus-visible { background: #F4D79B; }
+  a:focus-visible { outline: 2px solid #F4D79B; outline-offset: 3px; }
+</style>
+</head>
+<body>
+<main>
+  <img src="assets/logos/anchor-white.png" alt="" width="400" height="378">
+  <h1>This page sailed without us.</h1>
+  <p>Whatever you were looking for isn't on this boat. We're steering you back to port<span id="count"></span>.</p>
+  <a href="./">Take me home now</a>
+</main>
+<script>
+  // back to the homepage after a few seconds; the button works right away, and with scripts off it is all that is needed
+  (function () {
+    var left = 5, el = document.getElementById('count'), home = document.querySelector('a').href;
+    el.textContent = ' in ' + left;
+    var t = setInterval(function () {
+      left -= 1;
+      if (left <= 0) { clearInterval(t); location.replace(home); } else { el.textContent = ' in ' + left; }
+    }, 1000);
+  })();
+</script>
+</body>
+</html>
