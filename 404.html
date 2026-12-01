@@ -42,8 +42,17 @@
   <a href="./">Take me home now</a>
 </main>
 <script>
-  // back to the homepage after a few seconds; the button works right away, and with scripts off it is all that is needed
   (function () {
+    // The old site (a GoDaddy site builder) had these pages. Old links and search results still point at them, so they go straight
+    // to the matching part of the new page instead of showing a "not found" message.
+    var old = { 'events': '#shows', 'contact-us': '#book', 'the-crew': '#about', 'video-&-photo-gallery': '#watch', 'unplugged-1': '#watch' };
+    var base = new URL(document.baseURI).pathname;
+    var rel = location.pathname.slice(base.length);
+    try { rel = decodeURIComponent(rel); } catch (e) {}
+    rel = rel.toLowerCase().replace(/\/+$/, '');
+    if (old[rel]) { location.replace(base + old[rel]); return; }
+
+    // anything else: a cheeky message, then back to the homepage after a few seconds (the button works right away)
     var left = 5, el = document.getElementById('count'), home = document.querySelector('a').href;
     el.textContent = ' in ' + left;
     var t = setInterval(function () {
